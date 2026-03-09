@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/neeraj/Desktop/DEX-Arbitrage-Challenge/part1/build",
+  "command": "/usr/bin/c++  -I/home/neeraj/Desktop/DEX-Arbitrage-Challenge/part1/include -std=gnu++17 -O2 -Wall -Wextra -o CMakeFiles/arbitrage_detector.dir/src/main.cpp.o -c /home/neeraj/Desktop/DEX-Arbitrage-Challenge/part1/src/main.cpp",
+  "file": "/home/neeraj/Desktop/DEX-Arbitrage-Challenge/part1/src/main.cpp",
+  "output": "CMakeFiles/arbitrage_detector.dir/src/main.cpp.o"
+}
+]
